@@ -1,0 +1,9 @@
+[user]
+	name = xxxxxxxxx-Hugo Lee
+	email = lgy19940814@petalmail.com
+[core]
+	editor = vim
+[color]
+	ui = true
+[init]
+	defaultBranch = main

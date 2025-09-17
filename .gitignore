@@ -1,0 +1,18 @@
+# 忽略备份文件
+*.backup
+*.old
+backups/
+
+# 忽略临时文件
+*.swp
+*.swo
+*~
+
+# 忽略机器特定配置和敏感信息
+*.local
+.secrets/
+.env
+credentials
+id_rsa*
+*.pem
+configs/vim/vimdir/plugged/
